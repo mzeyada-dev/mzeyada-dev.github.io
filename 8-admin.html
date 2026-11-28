@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>لوحة التحكم</title>
+<link rel="stylesheet" href="style.css">
+<style>
+.panel{max-width:640px;margin:0 auto;padding:60px 5vw}
+.panel h1{font-size:2.2rem;font-weight:800;margin-bottom:6px}
+.panel p.d{color:var(--mute);margin-bottom:28px}
+.f{border-top:2px solid var(--ink);padding:18px 0}
+.f label{display:block;font-weight:700;margin-bottom:8px}
+.f input[type=text]{width:100%;padding:14px;border:1px solid var(--ink);background:#fff;font:inherit;direction:ltr}
+.f input[type=range]{width:100%;accent-color:var(--or)}
+.row{display:flex;gap:10px;flex-wrap:wrap;margin-top:14px}
+.row button{padding:13px 22px;border:0;font:inherit;font-weight:700;cursor:pointer;background:var(--ink);color:#fff}
+.row button.or{background:var(--or)}
+.out{direction:ltr;text-align:left;background:#111;color:#eee;padding:14px;font-family:monospace;font-size:.85rem;white-space:pre-wrap;word-break:break-all;margin-top:10px}
+.msg{color:var(--or);font-weight:700;min-height:1.6em;margin-top:8px}
+</style>
+</head>
+<body>
+<div class="panel">
+  <h1>لوحة التحكم</h1>
+  <p class="d">غيّر موسيقى الموقع. جرّب هنا الأول، وبعدين انسخ الإعداد عشان يظهر للزوار.</p>
+  <div class="f"><label for="u">لينك يوتيوب</label><input id="u" type="text" placeholder="https://www.youtube.com/watch?v=..."></div>
+  <div class="f"><label for="v">مستوى الصوت: <span id="vv">40</span></label><input id="v" type="range" min="0" max="100" value="40"></div>
+  <div class="row">
+    <button class="or" id="play" type="button">تشغيل تجريبي</button>
+    <button id="stop" type="button">إيقاف</button>
+    <button id="save" type="button">احفظ على جهازي</button>
+    <button id="reset" type="button">امسح</button>
+  </div>
+  <p class="msg" id="msg"></p>
+  <div class="f"><label>الإعداد للزوار (انسخه وابعته أو حطه في config.js)</label>
+    <div class="out" id="out"></div>
+    <div class="row"><button id="copy" type="button">نسخ</button><a class="arrow" style="width:auto;padding:0 18px;height:auto;margin:0;display:inline-grid;line-height:44px" href="index.html">← الموقع</a></div>
+  </div>
+</div>
+<div style="display:none"><button id="music-btn"><b></b></button></div>
+<script src="config.js"></script>
+<script src="music.js"></script>
+<script>
+var $=function(i){return document.getElementById(i)};
+var c=MZMusic.cfg(); $('u').value=c.url||''; $('v').value=c.volume||40; $('vv').textContent=$('v').value;
+function cur(){return {url:$('u').value.trim(),volume:+$('v').value}}
+function show(){ $('out').textContent='window.SITE_CONFIG = {\n  music: { url: "'+cur().url+'", volume: '+cur().volume+' }\n};'; }
+function say(t){$('msg').textContent=t}
+show();
+$('v').oninput=function(){$('vv').textContent=this.value;MZMusic.setVolume(+this.value);show()};
+$('u').oninput=show;
+function ok(){ if(!MZMusic.vid($('u').value)){say('اللينك مش مظبوط. حط لينك فيديو يوتيوب.');return false} return true }
+$('play').onclick=function(){ if(!ok())return; localStorage.setItem(MZMusic.KEY,JSON.stringify(cur())); MZMusic.load(); MZMusic.play(); say('شغال تجريبي على جهازك.') };
+$('stop').onclick=function(){MZMusic.pause();say('اتوقف.')};
+$('save').onclick=function(){ if(!ok())return; localStorage.setItem(MZMusic.KEY,JSON.stringify(cur())); say('اتحفظ على جهازك بس. للزوار انسخ الإعداد.') };
+$('reset').onclick=function(){localStorage.removeItem(MZMusic.KEY);say('اتمسح من جهازك.')};
+$('copy').onclick=function(){ var t=$('out').textContent; if(navigator.clipboard){navigator.clipboard.writeText(t).then(function(){say('اتنسخ.')},function(){say('انسخ النص يدوي.')})} else say('انسخ النص يدوي.') };
+</script>
+</body>
+</html>
