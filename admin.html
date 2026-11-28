@@ -18,10 +18,10 @@
 .row button{padding:13px 22px;border:0;font:inherit;font-weight:700;cursor:pointer;background:var(--ink);color:#fff}
 .row button.or{background:var(--or)}
 .out{direction:ltr;text-align:left;background:#111;color:#eee;padding:14px;font-family:monospace;font-size:.85rem;white-space:pre-wrap;word-break:break-all;margin-top:10px}
-.bar{position:fixed;left:0;right:0;bottom:0;z-index:50;background:#111;padding:12px 5vw;display:flex;gap:10px;align-items:center;justify-content:center;flex-wrap:wrap}
-.bar button{padding:14px 28px;border:0;font:inherit;font-weight:800;cursor:pointer;background:var(--or);color:#fff;font-size:1.05rem}
-.bar button.g{background:#fff;color:#111}
-.bar .m{color:#fff;font-weight:700}
+.sbar{position:fixed;left:0;right:0;bottom:0;z-index:50;background:#111;padding:12px 5vw;display:flex;gap:10px;align-items:center;justify-content:center;flex-wrap:wrap}
+.sbar button{padding:14px 28px;border:0;font:inherit;font-weight:800;cursor:pointer;background:var(--or);color:#fff;font-size:1.05rem}
+.sbar button.g{background:#fff;color:#111}
+.sbar .m{color:#fff;font-weight:700}
 .panel{padding-bottom:140px}
 .msg{color:var(--or);font-weight:700;min-height:1.6em;margin-top:8px}
 </style>
@@ -43,7 +43,7 @@
     <div class="row"><button id="copy" type="button">نسخ</button><a class="arrow" style="width:auto;padding:0 18px;height:auto;margin:0;display:inline-grid;line-height:44px" href="./">← الموقع</a></div>
   </div>
 </div>
-<div class="bar"><button id="save" type="button">حفظ</button><button class="g" id="play2" type="button">تشغيل تجريبي</button><span class="m" id="msg2"></span></div>
+<div class="sbar"><button id="save" type="button">حفظ</button><button class="g" id="play2" type="button">تشغيل تجريبي</button><span class="m" id="msg2"></span></div>
 <div style="display:none"><button id="music-btn"><b></b></button></div>
 <script src="config.js"></script>
 <script src="music.js"></script>
