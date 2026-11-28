@@ -1,4 +1,4 @@
-/* إعدادات الموقع. عدّل لينك الموسيقى هنا أو من صفحة admin.html وابعت الناتج. */
+/* Site settings. Music link below. Previous track (swap back if needed): https://youtu.be/AQwBKdn3YMg */
 window.SITE_CONFIG = {
-  music: { url: "https://youtu.be/AQwBKdn3YMg", volume: 40 }
+  music: { url: "https://youtu.be/bjCdD4mgfRc", volume: 40 }
 };
