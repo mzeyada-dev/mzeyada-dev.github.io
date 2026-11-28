@@ -18,27 +18,32 @@
 .row button{padding:13px 22px;border:0;font:inherit;font-weight:700;cursor:pointer;background:var(--ink);color:#fff}
 .row button.or{background:var(--or)}
 .out{direction:ltr;text-align:left;background:#111;color:#eee;padding:14px;font-family:monospace;font-size:.85rem;white-space:pre-wrap;word-break:break-all;margin-top:10px}
+.bar{position:fixed;left:0;right:0;bottom:0;z-index:50;background:#111;padding:12px 5vw;display:flex;gap:10px;align-items:center;justify-content:center;flex-wrap:wrap}
+.bar button{padding:14px 28px;border:0;font:inherit;font-weight:800;cursor:pointer;background:var(--or);color:#fff;font-size:1.05rem}
+.bar button.g{background:#fff;color:#111}
+.bar .m{color:#fff;font-weight:700}
+.panel{padding-bottom:140px}
 .msg{color:var(--or);font-weight:700;min-height:1.6em;margin-top:8px}
 </style>
 </head>
 <body>
 <div class="panel">
   <h1>لوحة التحكم</h1>
-  <p class="d">غيّر موسيقى الموقع. جرّب هنا الأول، وبعدين انسخ الإعداد عشان يظهر للزوار.</p>
+  <p class="d">غيّر موسيقى الموقع. جرّب هنا الأول، وبعدين انسخ الإعداد عشان يظهر للزوار. اللينك الحالي للزوار متظبط بالفعل.</p>
   <div class="f"><label for="u">لينك يوتيوب</label><input id="u" type="text" placeholder="https://www.youtube.com/watch?v=..."></div>
   <div class="f"><label for="v">مستوى الصوت: <span id="vv">40</span></label><input id="v" type="range" min="0" max="100" value="40"></div>
   <div class="row">
     <button class="or" id="play" type="button">تشغيل تجريبي</button>
     <button id="stop" type="button">إيقاف</button>
-    <button id="save" type="button">احفظ على جهازي</button>
     <button id="reset" type="button">امسح</button>
   </div>
   <p class="msg" id="msg"></p>
-  <div class="f"><label>الإعداد للزوار (انسخه وابعته أو حطه في config.js)</label>
+  <div class="f"><label>الإعداد للزوار (لو غيّرت اللينك، انسخه وابعته عشان يتحدّث للزوار)</label>
     <div class="out" id="out"></div>
     <div class="row"><button id="copy" type="button">نسخ</button><a class="arrow" style="width:auto;padding:0 18px;height:auto;margin:0;display:inline-grid;line-height:44px" href="./">← الموقع</a></div>
   </div>
 </div>
+<div class="bar"><button id="save" type="button">حفظ</button><button class="g" id="play2" type="button">تشغيل تجريبي</button><span class="m" id="msg2"></span></div>
 <div style="display:none"><button id="music-btn"><b></b></button></div>
 <script src="config.js"></script>
 <script src="music.js"></script>
@@ -47,14 +52,15 @@ var $=function(i){return document.getElementById(i)};
 var c=MZMusic.cfg(); $('u').value=c.url||''; $('v').value=c.volume||40; $('vv').textContent=$('v').value;
 function cur(){return {url:$('u').value.trim(),volume:+$('v').value}}
 function show(){ $('out').textContent='window.SITE_CONFIG = {\n  music: { url: "'+cur().url+'", volume: '+cur().volume+' }\n};'; }
-function say(t){$('msg').textContent=t}
+function say(t){$('msg').textContent=t;$('msg2').textContent=t}
+$('play2').onclick=function(){$('play').onclick()};
 show();
 $('v').oninput=function(){$('vv').textContent=this.value;MZMusic.setVolume(+this.value);show()};
 $('u').oninput=show;
 function ok(){ if(!MZMusic.vid($('u').value)){say('اللينك مش مظبوط. حط لينك فيديو يوتيوب.');return false} return true }
 $('play').onclick=function(){ if(!ok())return; localStorage.setItem(MZMusic.KEY,JSON.stringify(cur())); MZMusic.load(); MZMusic.play(); say('شغال تجريبي على جهازك.') };
 $('stop').onclick=function(){MZMusic.pause();say('اتوقف.')};
-$('save').onclick=function(){ if(!ok())return; localStorage.setItem(MZMusic.KEY,JSON.stringify(cur())); say('اتحفظ على جهازك بس. للزوار انسخ الإعداد.') };
+$('save').onclick=function(){ if(!ok())return; localStorage.setItem(MZMusic.KEY,JSON.stringify(cur())); say('تم الحفظ على جهازك. للزوار: انسخ الإعداد تحت وابعته.') };
 $('reset').onclick=function(){localStorage.removeItem(MZMusic.KEY);say('اتمسح من جهازك.')};
 $('copy').onclick=function(){ var t=$('out').textContent; if(navigator.clipboard){navigator.clipboard.writeText(t).then(function(){say('اتنسخ.')},function(){say('انسخ النص يدوي.')})} else say('انسخ النص يدوي.') };
 </script>
