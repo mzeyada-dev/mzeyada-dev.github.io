@@ -8,7 +8,7 @@
 <link rel="canonical" href="https://mzeyada-dev.github.io/">
 <meta name="robots" content="index, follow, max-image-preview:large">
 <meta name="author" content="Mohamed Zeyada">
-<meta name="theme-color" content="#000000">
+<meta name="theme-color" content="#F6E7D6">
 <meta property="og:type" content="profile">
 <meta property="og:site_name" content="Mohamed Zeyada">
 <meta property="og:title" content="Mohamed Zeyada | Architect - Finishing Works &amp; Site Supervision">
@@ -23,7 +23,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="style.css?v=3">
+<link rel="stylesheet" href="style.css?v=4">
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -41,7 +41,7 @@
       "address": { "@type": "PostalAddress", "addressLocality": "Giza", "addressCountry": "EG" },
       "knowsAbout": ["Architecture", "Interior finishing", "Construction drawings", "Site supervision"],
       "knowsLanguage": ["ar", "en"],
-      "sameAs": ["https://www.linkedin.com/in/mohamed-zeyada-arch/"]
+      "sameAs": ["https://www.linkedin.com/in/mohamed-zayada-arch/"]
     },
     {
       "@type": "WebSite",
@@ -60,32 +60,30 @@
 <header class="bar">
   <a class="mark" href="#top" aria-label="Top">MZ<span>.</span></a>
   <nav class="nav">
-    <a href="#projects">Projects</a>
-    <a href="#about">About</a>
-    <a href="#cv">CV</a>
-    <a href="#contact">Contact</a>
+    <a class="pill" href="#projects">Projects</a>
+    <a class="pill" href="#about">About</a>
+    <a class="pill" href="#cv">CV</a>
+    <a class="pill" href="#contact">Contact</a>
   </nav>
   <div class="mus">
-    <button id="music-btn" type="button" aria-pressed="false"><i></i><b>Music</b></button>
+    <button id="music-btn" class="pill" type="button" aria-pressed="false"><i></i><b>Music</b></button>
     <input id="music-vol" type="range" min="0" max="100" aria-label="Volume">
   </div>
 </header>
 
 <main id="top">
+  <div class="wrap">
 
-  <section class="hero">
-    <div class="wrap">
-      <div class="hero-top">
-        <span>Architect &middot; Design &middot; Finishing works &middot; Site supervision</span>
-        <span>Giza, EG</span>
+    <section class="hero">
+      <p class="eyebrow">Architect</p>
+      <h1 class="name">Mohamed Zeyada</h1>
+      <p class="lede">I design buildings and follow them on site from the first drawing to handover.</p>
+
+      <div class="cta">
+        <a class="btn primary" href="#projects">View projects <span class="circ" aria-hidden="true">&rarr;</span></a>
+        <a class="btn" href="https://www.linkedin.com/in/mohamed-zeyada-arch/" rel="me noopener">LinkedIn</a>
       </div>
 
-      <h1 class="name"><span>Mohamed</span> <span>Zeyada</span></h1>
-      <span class="name-rule" aria-hidden="true"></span>
-      <p class="lede">I design buildings and follow them on site from the first drawing to handover.</p>
-    </div>
-
-    <div class="wrap">
       <div class="slider" id="slider">
         <div class="sl-head">
           <span class="sl-num" id="s-num">01</span>
@@ -116,84 +114,92 @@
 
         <div class="prog" aria-hidden="true"><i id="s-prog"></i></div>
       </div>
-    </div>
-  </section>
 
-  <section id="projects" class="sec">
-    <div class="wrap">
+      <ul class="stats rv">
+        <li class="stat"><b>03</b><span>Disciplines</span></li>
+        <li class="stat"><b>EN&middot;AR</b><span>Languages</span></li>
+        <li class="stat"><b>Giza</b><span>Base</span></li>
+      </ul>
+    </section>
+
+    <section id="projects" class="sec">
       <div class="sec-head rv">
-        <span class="n">01</span>
+        <span class="chip">01</span>
         <h2>Projects</h2>
       </div>
 
-      <div class="proj rv">
+      <article class="proj rv">
         <figure class="ph"><img src="prj-1.jpg" alt="Empty concrete hall with a large window and a wooden bench"></figure>
         <div class="proj-meta">
-          <span class="n">01</span>
-          <h3>Interior finishing</h3>
-          <p>Smooth plaster, linear lighting and marble floors in a calm palette.</p>
+          <span class="chip">01</span>
+          <div>
+            <h3>Interior finishing</h3>
+            <p>Smooth plaster, linear lighting and marble floors in a calm palette.</p>
+          </div>
         </div>
-      </div>
+      </article>
 
-      <div class="proj rv">
+      <article class="proj rv">
         <figure class="ph"><img src="prj-2.jpg" alt="Timber slats curving across a ceiling"></figure>
         <div class="proj-meta">
-          <span class="n">02</span>
-          <h3>Finishing details</h3>
-          <p>Stone, timber and shadow gaps. Precision in the smallest detail.</p>
+          <span class="chip">02</span>
+          <div>
+            <h3>Finishing details</h3>
+            <p>Stone, timber and shadow gaps. Precision in the smallest detail.</p>
+          </div>
         </div>
-      </div>
+      </article>
 
-      <div class="proj rv">
+      <article class="proj rv">
         <figure class="ph"><img src="prj-3.jpg" alt="Sculptural timber staircase under a skylight"></figure>
         <div class="proj-meta">
-          <span class="n">03</span>
-          <h3>Facades and stairs</h3>
-          <p>Strong lines and shadows that give a building character.</p>
+          <span class="chip">03</span>
+          <div>
+            <h3>Facades and stairs</h3>
+            <p>Strong lines and shadows that give a building character.</p>
+          </div>
         </div>
-      </div>
+      </article>
 
       <p class="note">Images are illustrative.</p>
-    </div>
-  </section>
+    </section>
 
-  <section id="about" class="sec dark">
-    <div class="wrap">
-      <div class="sec-head rv">
-        <span class="n">02</span>
-        <h2>About</h2>
+    <section id="about" class="sec">
+      <div class="dark rv">
+        <div class="sec-head">
+          <span class="chip light">02</span>
+          <h2>About</h2>
+        </div>
+        <p class="statement">I am Mohamed Zeyada, an architect. I work on design, finishing works and site supervision, and follow the work on site from the first pour of concrete to the last touch.</p>
+        <ul class="facts">
+          <li><span class="k">Focus</span><span class="v">Architecture and finishing</span></li>
+          <li><span class="k">Style</span><span class="v">Modern, minimal, premium</span></li>
+          <li><span class="k">Base</span><span class="v">Giza, Egypt</span></li>
+        </ul>
       </div>
-      <p class="statement rv">I am Mohamed Zeyada, an architect. I work on design, finishing works and site supervision, and follow the work on site from the first pour of concrete to the last touch.</p>
-      <ul class="facts rv">
-        <li><span class="k">Focus</span><span class="v">Architecture and finishing</span></li>
-        <li><span class="k">Style</span><span class="v">Modern, minimal, premium</span></li>
-        <li><span class="k">Base</span><span class="v">Giza, Egypt</span></li>
-      </ul>
-    </div>
-  </section>
+    </section>
 
-  <section id="cv" class="sec">
-    <div class="wrap">
+    <section id="cv" class="sec">
       <div class="sec-head rv">
-        <span class="n">03</span>
+        <span class="chip">03</span>
         <h2>CV</h2>
       </div>
       <noscript><p class="statement">Architect - design, finishing works and site supervision.</p></noscript>
-      <div id="cv-body"></div>
-    </div>
-  </section>
+      <div class="card" id="cv-body"></div>
+    </section>
 
-  <section id="contact" class="sec dark">
-    <div class="wrap">
-      <div class="sec-head rv">
-        <span class="n">04</span>
-        <h2>Contact</h2>
+    <section id="contact" class="sec">
+      <div class="dark rv">
+        <div class="sec-head">
+          <span class="chip light">04</span>
+          <h2>Contact</h2>
+        </div>
+        <p class="statement small">For work enquiries, reach me on LinkedIn.</p>
+        <a class="btn primary" href="https://www.linkedin.com/in/mohamed-zeyada-arch/" rel="me noopener">Open LinkedIn <span class="circ" aria-hidden="true">&rarr;</span></a>
       </div>
-      <p class="statement rv">For work enquiries, reach me on LinkedIn.</p>
-      <p class="link-big rv"><a href="https://www.linkedin.com/in/mohamed-zeyada-arch/" rel="me noopener">linkedin.com/in/mohamed-zeyada-arch</a></p>
-    </div>
-  </section>
+    </section>
 
+  </div>
 </main>
 
 <footer class="foot">
@@ -208,6 +214,6 @@
 <script src="cv-data.js?v=2"></script>
 <script src="cv.js?v=2"></script>
 <script src="music.js?v=2"></script>
-<script src="script.js?v=3"></script>
+<script src="script.js?v=4"></script>
 </body>
 </html>
