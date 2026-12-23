@@ -37,7 +37,7 @@
   function pause() { wantPlay = false; if (ready) player.pauseVideo(); sync(); }
   function isPlaying() { return ready && player.getPlayerState && player.getPlayerState() === 1; }
   var btn;
-  function sync() { if (btn) { var p = isPlaying() || (wantPlay && !ready); btn.setAttribute('aria-pressed', p); btn.querySelector('b').textContent = p ? 'إيقاف' : 'موسيقى'; btn.classList.toggle('on', p); } }
+  function sync() { if (btn) { var p = isPlaying() || (wantPlay && !ready); btn.setAttribute('aria-pressed', p); btn.querySelector('b').textContent = p ? 'Stop' : 'Music'; btn.classList.toggle('on', p); } }
   window.MZMusic = { play: play, pause: pause, load: load, vid: vid, cfg: cfg, KEY: KEY, isPlaying: isPlaying,
     setVolume: function (v) { if (ready) player.setVolume(v); } };
   document.addEventListener('DOMContentLoaded', function () {

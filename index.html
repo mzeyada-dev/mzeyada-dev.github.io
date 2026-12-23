@@ -19,7 +19,7 @@
 <meta name="twitter:title" content="Mohamed Zeyada | Architect">
 <meta name="twitter:description" content="Architect Mohamed Zeyada - design, finishing works and site supervision.">
 <meta name="twitter:image" content="https://mzeyada-dev.github.io/9-img-hero.jpg">
-<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="style.css?v=2">
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -30,7 +30,7 @@
       "name": "Mohamed Zeyada",
       "alternateName": ["محمد ذيادة", "Mohamed Zeyada Architect"],
       "jobTitle": "Architect",
-      "description": "Architect working on design and finishing works, following projects on site from the first drawing to handover.",
+      "description": "Architect working on design, finishing works and site supervision, following projects on site from the first drawing to handover.",
       "url": "https://mzeyada-dev.github.io/",
       "mainEntityOfPage": "https://mzeyada-dev.github.io/",
       "image": "https://mzeyada-dev.github.io/9-img-hero.jpg",
@@ -52,8 +52,10 @@
 </script>
 </head>
 <body>
+
 <header class="bar">
-  <a class="plus" href="#top">+1</a>
+  <a class="mark" href="#top" aria-label="Top">MZ<span class="dot">.</span></a>
+  <span class="bar-line" aria-hidden="true"></span>
   <nav>
     <a href="#projects">Projects</a>
     <a href="#about">About</a>
@@ -64,78 +66,115 @@
 </header>
 
 <main id="top">
+
   <section class="hero slider" aria-roledescription="carousel" aria-label="Gallery">
-    <div class="slides">
-      <figure class="slide on"><img src="9-img-hero.jpg" alt="Modern concrete and glass villa in black and white"></figure>
-      <figure class="slide"><img src="10-img-int.jpg" alt="Modern finished living room interior"></figure>
-      <figure class="slide"><img src="11-img-detail.jpg" alt="Stone and wood finishing detail"></figure>
-      <figure class="slide"><img src="12-img-stair.jpg" alt="Staircase and facade with sculptural lines"></figure>
+    <div class="wash" aria-hidden="true"><img src="9-img-hero.jpg" alt=""></div>
+    <span class="diag d1" aria-hidden="true"></span>
+    <span class="diag d2" aria-hidden="true"></span>
+    <span class="scat s1" aria-hidden="true">A</span>
+    <span class="scat s2" aria-hidden="true">R</span>
+    <span class="scat s3" aria-hidden="true">C</span>
+    <span class="scat s4" aria-hidden="true">H</span>
+
+    <div class="strip">
+      <div class="slides">
+        <figure class="slide on"><img src="9-img-hero.jpg" alt="Modern concrete and glass villa in black and white"></figure>
+        <figure class="slide"><img src="10-img-int.jpg" alt="Modern finished living room interior"></figure>
+        <figure class="slide"><img src="11-img-detail.jpg" alt="Stone and wood finishing detail"></figure>
+        <figure class="slide"><img src="12-img-stair.jpg" alt="Staircase and facade with sculptural lines"></figure>
+      </div>
+      <span class="slash" aria-hidden="true"></span>
     </div>
-    <div class="shade"></div>
-    <div class="orange-bar"></div>
+
     <div class="hero-text">
-      <p class="tag">Architect</p>
-      <p class="word" aria-hidden="true">zeyada<span class="dot">.</span></p>
-      <h1 class="name">Mohamed Zeyada</h1>
-      <p class="sub">Modern design and finishing. Clean lines, measured materials, details you notice.</p>
+      <h1 class="name"><span class="kick">Mohamed</span> <span class="big">Zeyada</span></h1>
+      <p class="lede">Architecture, finishing works and site supervision.<br>From the first drawing to the last detail.</p>
     </div>
-    <p class="vertical">MATERIAL · SPACE · LIGHT</p>
-    <div class="ctrl">
-      <button type="button" class="nx" id="prev" aria-label="Previous">←</button>
-      <button type="button" class="nx" id="next" aria-label="Next">→</button>
-      <span class="count"><b id="cur">01</b> / 04</span>
+
+    <p class="vleft" aria-hidden="true"><span>Architecture</span><span>Finishing</span><span>Supervision</span></p>
+
+    <div class="side" aria-hidden="true">
+      <span class="x">×</span>
       <div class="dots" id="dots"></div>
     </div>
-    <div class="prog"><i id="prog"></i></div>
+
+    <button class="nav-a prev" id="prev" type="button" aria-label="Previous image"><span class="n">01</span><span class="a">←</span></button>
+    <button class="nav-a next" id="next" type="button" aria-label="Next image"><span class="a">→</span><span class="n">02</span></button>
+
+    <div class="count" aria-hidden="true"><b id="cur">001</b></div>
+    <div class="prog" aria-hidden="true"><i id="prog"></i></div>
   </section>
 
-  <section id="projects" class="projects">
-    <div class="head"><span class="idx">— 01</span><h2>Projects</h2></div>
+  <section id="projects" class="sec">
+    <div class="sec-head">
+      <span class="idx">— 01</span>
+      <h2>Projects</h2>
+      <span class="rule" aria-hidden="true"></span>
+    </div>
     <div class="rows">
       <article class="proj">
-        <div class="ph"><img src="10-img-int.jpg" alt="Modern finished living room interior"><i></i></div>
-        <div class="info"><span>01</span><h3>Interior finishing</h3><p>Smooth plaster, linear lighting and marble floors in a calm palette.</p></div>
+        <div class="ph"><img src="10-img-int.jpg" alt="Modern finished living room interior"></div>
+        <div class="info"><span class="n">01</span><h3>Interior finishing</h3><p>Smooth plaster, linear lighting and marble floors in a calm palette.</p></div>
       </article>
       <article class="proj rev">
-        <div class="ph"><img src="11-img-detail.jpg" alt="Stone and wood finishing detail"><i></i></div>
-        <div class="info"><span>02</span><h3>Finishing details</h3><p>Stone, timber and shadow gaps. Precision in the smallest detail.</p></div>
+        <div class="ph"><img src="11-img-detail.jpg" alt="Stone and wood finishing detail"></div>
+        <div class="info"><span class="n">02</span><h3>Finishing details</h3><p>Stone, timber and shadow gaps. Precision in the smallest detail.</p></div>
       </article>
       <article class="proj">
-        <div class="ph"><img src="12-img-stair.jpg" alt="Staircase and facade with sculptural lines"><i></i></div>
-        <div class="info"><span>03</span><h3>Facades and stairs</h3><p>Strong lines and shadows that give a building character.</p></div>
+        <div class="ph"><img src="12-img-stair.jpg" alt="Staircase and facade with sculptural lines"></div>
+        <div class="info"><span class="n">03</span><h3>Facades and stairs</h3><p>Strong lines and shadows that give a building character.</p></div>
       </article>
     </div>
     <p class="note">Images are illustrative.</p>
   </section>
 
-  <section id="about" class="about">
-    <div class="head"><span class="idx">— 02</span><h2>About</h2></div>
+  <section id="about" class="sec">
+    <div class="sec-head">
+      <span class="idx">— 02</span>
+      <h2>About</h2>
+      <span class="rule" aria-hidden="true"></span>
+    </div>
     <p class="statement">I am Mohamed Zeyada, an architect. I work on design, finishing works and site supervision, and follow the work on site from the first pour of concrete to the last touch.</p>
     <ul class="facts">
-      <li><b>FOCUS</b><span>Architecture and finishing</span></li>
-      <li><b>STYLE</b><span>Modern, minimal, premium</span></li>
-      <li><b>BASE</b><span>Giza, Egypt</span></li>
+      <li><b>Focus</b><span>Architecture and finishing</span></li>
+      <li><b>Style</b><span>Modern, minimal, premium</span></li>
+      <li><b>Base</b><span>Giza, Egypt</span></li>
     </ul>
   </section>
 
-  <section id="cv" class="cv">
-    <div class="head"><span class="idx">— 03</span><h2>CV</h2></div>
+  <section id="cv" class="sec">
+    <div class="sec-head">
+      <span class="idx">— 03</span>
+      <h2>CV</h2>
+      <span class="rule" aria-hidden="true"></span>
+    </div>
     <noscript><p class="statement">Architect - design, finishing works and site supervision.</p></noscript>
     <p class="statement cv-sum" id="cv-sum"></p>
     <div class="cv-grid" id="cv-grid"></div>
   </section>
 
-  <section id="contact" class="contact">
-    <div class="head"><span class="idx">— 04</span><h2>Contact</h2></div>
+  <section id="contact" class="sec">
+    <div class="sec-head">
+      <span class="idx">— 04</span>
+      <h2>Contact</h2>
+      <span class="rule" aria-hidden="true"></span>
+    </div>
     <p class="statement">For work enquiries, reach me on LinkedIn.</p>
-    <p class="statement"><a class="lk" href="https://www.linkedin.com/in/mohamed-zeyada-arch/" rel="me noopener">linkedin.com/in/mohamed-zeyada-arch</a></p>
+    <p class="statement big-link"><a class="lk" href="https://www.linkedin.com/in/mohamed-zeyada-arch/" rel="me noopener">linkedin.com/in/mohamed-zeyada-arch</a></p>
   </section>
+
 </main>
-<footer><span>zeyada.</span><span>© <i id="y"></i> Mohamed Zeyada</span></footer>
-<script src="config.js?v=3"></script>
+
+<footer class="foot">
+  <span>© <i id="y"></i> Mohamed Zeyada</span>
+  <span class="plus" aria-hidden="true">+</span>
+  <a href="#top">Top ↑</a>
+</footer>
+
+<script src="config.js?v=4"></script>
 <script src="cv-data.js"></script>
 <script src="cv.js"></script>
 <script src="music.js"></script>
-<script src="script.js"></script>
+<script src="script.js?v=2"></script>
 </body>
 </html>
