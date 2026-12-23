@@ -1,6 +1,6 @@
 /* CV DATA. Edit only this file to change the CV section.
    sample:true  = made-up placeholder text (shows a small SAMPLE tag on the page).
-   sample:false = real, from his Facebook profile (architect, Giza, Ajna Developments, GUC).
+   sample:false = real, from his Facebook profile (architect, Giza, GUC).
    Replace sample items with real ones, then set sample:false (or delete the flag). */
 window.CV = {
   summary: { sample: true, text: "Architect focused on modern residential and commercial design, with hands-on control of finishing from first drawing to final handover." },
@@ -10,7 +10,7 @@ window.CV = {
     { label: "Languages", value: "Arabic (native), English (professional)", sample: true }
   ],
   experience: [
-    { role: "Architect", org: "Ajna Developments", dates: "2021 to Present", sample: false, datesSample: true,
+    { role: "Architect", org: "", dates: "2021 to Present", sample: false, datesSample: true,
       points: [
         "Led architectural design and detailing for residential and mixed-use buildings.",
         "Coordinated finishing packages with contractors and tracked progress floor by floor.",

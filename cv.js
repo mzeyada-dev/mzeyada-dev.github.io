@@ -9,8 +9,8 @@
   out += col('Profile', C.profile.map(function (r) {
     return '<div class="cv-row"><b>' + esc(r.label) + '</b><span>' + esc(r.value) + tag(r.sample) + '</span></div>'; }).join(''));
   out += col('Experience', C.experience.map(function (e, i) {
-    return '<div class="cv-item"><span class="cv-n">0' + (i + 1) + '</span><div><h4>' + esc(e.role) + tag(e.sample) + '</h4><p>' + esc(e.org) +
-      ' · ' + esc(e.dates) + tag(e.datesSample) + '</p><ul>' + e.points.map(function (p) { return '<li>' + esc(p) + '</li>'; }).join('') +
+    return '<div class="cv-item"><span class="cv-n">0' + (i + 1) + '</span><div><h4>' + esc(e.role) + tag(e.sample) + '</h4><p>' + (e.org ? esc(e.org) + ' · ' : '') +
+      esc(e.dates) + tag(e.datesSample) + '</p><ul>' + e.points.map(function (p) { return '<li>' + esc(p) + '</li>'; }).join('') +
       '</ul>' + (e.pointsSample ? '<em class="smp">Sample</em>' : '') + '</div></div>'; }).join(''));
   out += col('Education', C.education.map(function (e, i) {
     return '<div class="cv-item"><span class="cv-n">0' + (i + 1) + '</span><div><h4>' + esc(e.school) + tag(e.sample) + '</h4><p>' + esc(e.degree) + tag(e.degreeSample) +
