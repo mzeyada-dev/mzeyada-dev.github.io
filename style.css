@@ -127,3 +127,6 @@ html[dir=ltr] .nx:first-child{}
 .chips{display:flex;flex-wrap:wrap;gap:8px;padding-top:14px}
 .chips span{border:1px solid var(--ink);padding:6px 12px;font-size:.85rem;font-weight:600}
 .cv-grid{grid-template-columns:repeat(auto-fit,minmax(300px,1fr))}
+
+/* Contact link */
+.lk{color:var(--or)}
