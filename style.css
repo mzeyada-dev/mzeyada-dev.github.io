@@ -140,10 +140,10 @@ img{display:block;max-width:100%}
   .bar nav{gap:14px}
   .bar nav a{font-size:.52rem;letter-spacing:.14em}
   #music-vol{display:none}
-  .strip{width:26vw;max-width:130px}
+  .strip{width:19vw;max-width:110px}
   .slash{height:4px;left:-55%;width:210%}
   .hero-text{top:34%}
-  .big{font-size:clamp(1.5rem,7vw,3rem);letter-spacing:.3em;margin-left:.3em}
+  .big{font-size:clamp(1.5rem,8.6vw,3rem);letter-spacing:.26em;margin-left:.26em}
   .lede{margin-top:2.2em;font-size:.55rem;letter-spacing:.1em}
   .vleft,.scat,.d2,.side{display:none}
   .nav-a{top:auto;bottom:24vh;transform:none}
@@ -155,6 +155,12 @@ img{display:block;max-width:100%}
   .proj.rev .ph{order:0}
   .ph img{height:clamp(200px,30vh,300px)}
   .facts{margin-top:4vh}
+}
+@media(max-width:400px){
+  .bar{gap:10px}
+  .bar nav{gap:10px}
+  .bar nav a{font-size:.46rem;letter-spacing:.1em}
+  .mark{font-size:.85rem}
 }
 @media(prefers-reduced-motion:reduce){
   html{scroll-behavior:auto}
